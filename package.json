@@ -1,0 +1,14 @@
+{
+  "name": "rdcl-inventario",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "seed:admin": "pnpm --filter @rdcl/api seed:admin",
+    "seed:catalog": "pnpm --filter @rdcl/api seed:catalog"
+  }
+}
